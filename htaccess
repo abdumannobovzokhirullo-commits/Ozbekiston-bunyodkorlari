@@ -1,0 +1,45 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page131748403.html
+
+RewriteEngine On
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://bunyodkor\.com/$1 [R=301,L]
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =https
+RewriteCond %{HTTP_HOST} ^www\.bunyodkor.com [NC]
+RewriteRule ^(.*)$ https://bunyodkor\.com/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^bosh-sahifa$ page131748403.html [NC]
+RewriteRule ^bosh-sahifa/$ page131748403.html [NC]
+
+RewriteRule ^tavsiyalari$ page132773663.html [NC]
+RewriteRule ^tavsiyalari/$ page132773663.html [NC]
+
+RewriteRule ^haqida$ page132123833.html [NC]
+RewriteRule ^haqida/$ page132123833.html [NC]
+
+RewriteRule ^bunyodkorlar_sahifasi$ page133263753.html [NC]
+RewriteRule ^bunyodkorlar_sahifasi/$ page133263753.html [NC]
+
+RewriteRule ^sahifasi$ page133264153.html [NC]
+RewriteRule ^sahifasi/$ page133264153.html [NC]
+
+RewriteRule ^ariza-qoldrish$ page132072423.html [NC]
+RewriteRule ^ariza-qoldrish/$ page132072423.html [NC]
+
+RewriteRule ^ommaviy_ofertasi$ page134230603.html [NC]
+RewriteRule ^ommaviy_ofertasi/$ page134230603.html [NC]
+
+RewriteRule ^bunyodkorlar_online_jurnali_birinchi_son$ page133818413.html [NC]
+RewriteRule ^bunyodkorlar_online_jurnali_birinchi_son/$ page133818413.html [NC]
+
+RewriteRule ^altbilgi$ page140490263.html [NC]
+RewriteRule ^altbilgi/$ page140490263.html [NC]
+
+

@@ -1,0 +1,15 @@
+User-Agent: *
+Disallow: /page136591923.html
+Disallow: /tilda/form*
+Disallow: /tilda/rec*
+Disallow: /tilda/click*
+Disallow: /tilda/scroll*
+Disallow: /tilda/popup*
+Disallow: /tilda/cart*
+Disallow: /tilda/product*
+Disallow: /tilda/event*
+Disallow:
+
+
+Sitemap: https://bunyodkor.com/sitemap.xml
+Sitemap: https://bunyodkor.com/sitemap-feeds.xml
